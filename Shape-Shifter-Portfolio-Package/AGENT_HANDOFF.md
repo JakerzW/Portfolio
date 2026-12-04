@@ -1,7 +1,7 @@
-# Shape-shifter — Portfolio Integration Package & Agent Handoff Guide
+# Shape Shifter — Portfolio Integration Package & Agent Handoff Guide
 
 ## Overview for the Portfolio Agent
-This package contains **Shape-shifter**, a mobile-first neon arcade polyomino deduction puzzle game designed by the user (originally prototyped in Excel and built in React + Tailwind CSS).
+This package contains **Shape Shifter**, a mobile-first neon arcade polyomino deduction puzzle game designed by the user (originally prototyped in Excel and built in React + Tailwind CSS).
 
 Version 2 (reworked after leaving Tripledot): rotate/flip removed, 20 new levels, every level has 2+ valid layouts and is verified solvable within 3 attempts.
 
@@ -24,7 +24,7 @@ Shape-Shifter-Portfolio-Package/
 ## Recommended Integration Methods
 
 ### Method 1: Static Sub-Route + `<iframe>` Embed (Recommended)
-Because **Shape-shifter** locks viewport scrolling (`overflow: hidden; touch-action: manipulation; height: 100dvh`) for drag-and-drop polyomino touch controls and uses its own Tailwind CSS reset, isolating it inside its own document prevents any CSS collisions or scroll-trapping on your portfolio page.
+Because **Shape Shifter** locks viewport scrolling (`overflow: hidden; touch-action: manipulation; height: 100dvh`) for drag-and-drop polyomino touch controls and uses its own Tailwind CSS reset, isolating it inside its own document prevents any CSS collisions or scroll-trapping on your portfolio page.
 
 1. **Copy the file:**
    Copy `static-embed/index.html` into your portfolio project's static/public folder:
@@ -50,7 +50,7 @@ Because **Shape-shifter** locks viewport scrolling (`overflow: hidden; touch-act
    ">
      <iframe
        src="/shape-shifter/index.html"
-       title="Shape-shifter Playable Game"
+       title="Shape Shifter Playable Game"
        style="width: 100%; height: 100%; border: 0; display: block;"
        allow="clipboard-write"
        loading="lazy"
@@ -71,7 +71,7 @@ If you prefer mounting the game directly as a React component without an `<ifram
 
 ## Game Summary (For Portfolio Case-Study Copy)
 If the user asks you to write a project showcase section or case study around the game, here are the key details:
-- **Title:** Shape-shifter
+- **Title:** Shape Shifter
 - **Genre:** Spatial Deduction / Polyomino Puzzle Game (Wordle meets Tangrams/Pentominoes)
 - **Origin:** First designed in a spreadsheet prototype while at Tripledot, then reworked into a new version after leaving (new levels, no rotate/flip, puzzles built around the attempts).
 - **Core Mechanics:**

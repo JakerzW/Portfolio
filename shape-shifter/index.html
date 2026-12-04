@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-  <title>Shape-shifter — The Polyomino Deduction Game</title>
+  <title>Shape Shifter — The Polyomino Deduction Game</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
@@ -56,7 +56,7 @@
     }
   
   </style>
-  <!-- ===== Shape-shifter mobile layout fix (paste just before </head>) ===== -->
+  <!-- ===== Shape Shifter mobile layout fix (paste just before </head>) ===== -->
   <style id="ss-mobile-fix">
     html, body { height: 100%; }
     /* App fills the real visible screen height (set by the script below) */
@@ -173,7 +173,7 @@
     else start();
   })();
   </script>
-  <!-- ===== end Shape-shifter mobile layout fix ===== -->
+  <!-- ===== end Shape Shifter mobile layout fix ===== -->
 </head>
 <body class="bg-arcade-bg text-white">
   <div id="root"></div>
@@ -1516,7 +1516,7 @@ function App() {
 
   // Share result
   const handleShare = () => {
-    const header = `Shape-shifter ${level.title} — ${gameStatus === 'won' ? attempts.length : 'X'}/3\n`;
+    const header = `Shape Shifter ${level.title} — ${gameStatus === 'won' ? attempts.length : 'X'}/3\n`;
     const rows = attempts.map(att => {
       let rowStr = '';
       for (let r = 0; r < 5; r++) {
@@ -1528,7 +1528,7 @@ function App() {
       }
       return rowStr;
     }).join('\n');
-    const shareText = `${header}\n${rows}Play Shape-shifter!`;
+    const shareText = `${header}\n${rows}Play Shape Shifter!`;
     navigator.clipboard.writeText(shareText).then(() => {
       setCopied(true);
       setTimeout(() => setCopied(false), 2500);
@@ -1551,7 +1551,7 @@ function App() {
     className: "flex flex-col"
   }, /*#__PURE__*/React.createElement("h1", {
     className: "font-arcade text-base sm:text-lg font-black tracking-widest text-transparent bg-clip-text bg-gradient-to-r from-arcade-cyan via-white to-arcade-magenta drop-shadow-[0_0_12px_rgba(0,245,212,0.6)]"
-  }, "SHAPE-SHIFTER"), /*#__PURE__*/React.createElement("span", {
+  }, "SHAPE SHIFTER"), /*#__PURE__*/React.createElement("span", {
     className: "text-[10px] sm:text-xs font-mono-tech text-gray-400 tracking-wider"
   }, level.title)), /*#__PURE__*/React.createElement("div", {
     className: "flex items-center gap-2"

@@ -1,5 +1,5 @@
 /**
- * Shape-shifter — Self-Contained React Component Module
+ * Shape Shifter — Self-Contained React Component Module
  * Can be imported into any React 18+ / Next.js / Vite portfolio project.
  * Note: Import './shape-shifter.css' alongside this component, or prefer embedding
  * 'static-embed/index.html' via an <iframe> for complete CSS & touch-scroll isolation.
@@ -1023,7 +1023,7 @@ function App() {
 
   // Share result
   const handleShare = () => {
-    const header = `Shape-shifter ${level.title} — ${gameStatus === 'won' ? attempts.length : 'X'}/3\n`;
+    const header = `Shape Shifter ${level.title} — ${gameStatus === 'won' ? attempts.length : 'X'}/3\n`;
     const rows = attempts.map(att => {
       let rowStr = '';
       for (let r = 0; r < 5; r++) {
@@ -1035,7 +1035,7 @@ function App() {
       }
       return rowStr;
     }).join('\n');
-    const shareText = `${header}\n${rows}Play Shape-shifter!`;
+    const shareText = `${header}\n${rows}Play Shape Shifter!`;
     navigator.clipboard.writeText(shareText).then(() => {
       setCopied(true);
       setTimeout(() => setCopied(false), 2500);
@@ -1058,7 +1058,7 @@ function App() {
     className: "flex flex-col"
   }, /*#__PURE__*/React.createElement("h1", {
     className: "font-arcade text-base sm:text-lg font-black tracking-widest text-transparent bg-clip-text bg-gradient-to-r from-arcade-cyan via-white to-arcade-magenta drop-shadow-[0_0_12px_rgba(0,245,212,0.6)]"
-  }, "SHAPE-SHIFTER"), /*#__PURE__*/React.createElement("span", {
+  }, "SHAPE SHIFTER"), /*#__PURE__*/React.createElement("span", {
     className: "text-[10px] sm:text-xs font-mono-tech text-gray-400 tracking-wider"
   }, level.title)), /*#__PURE__*/React.createElement("div", {
     className: "flex items-center gap-2"
