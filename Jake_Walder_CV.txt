@@ -1,149 +1,152 @@
 ======================================================================
-JAKE WALDER - GAME DESIGNER
+JAKE WALDER
 ======================================================================
-07805696730 | jiawalder@gmail.com | JakeWalder.com
+JakeWalder.com | JIAWalder@gmail.com | LinkedIn.com/in/JakeWalder
 
-Game Designer with a decade of experience shipping over 15 titles across PC, 
-console and mobile, dedicated to building innovative and engaging 
-gaming experiences. Creative thinker and problem-solver who is always 
-coming up with new ideas and solutions. Seeking an exciting and unique 
-project to get stuck into.
+Senior Game Designer with 7+ years’ experience on 15+ titles across
+mobile, PC and console, played by over 170 million players. Experience
+ranges from leading design and production to developing, scoring and
+shipping independent titles in Unity. A positive and dedicated
+problem-solver with a player-first mindset, focused on making every game
+great to play.
+
+Projects: Showreel · Penguin Slide · Woodoku · Meathook · The Adventure
+Pals
+
+======================================================================
+INDEPENDENT & FREELANCE WORK
+======================================================================
+
+Walder Games — Independent Game Developer
+Feb 2026 - Present
+----------------------------------------------------------------------
+* Designed, developed and released Penguin Slide on Itch.io
+  independently, from first prototype to launch, creating all code, art,
+  music, SFX and levels in Unity and using AI to accelerate development.
+* Developing 2 projects in Unity, a puzzle-adventure title Godmother and
+  a hunting-horror title, designing and implementing gameplay, writing
+  narrative and creating art, 3D models, music and SFX.
+
+Design Consultant & Composer — MEATHOOK, Indie Title
+Feb 2025 - July 2026
+----------------------------------------------------------------------
+* Conducted a full game audit and design consultation, improving core
+  mechanics and systems, tutorial and progression flow, level design and
+  UI/UX design.
+* Co-wrote, produced, mixed and mastered the soundtrack for Meathook
+  under the alias HYPNO.
 
 ======================================================================
 EXPERIENCE
 ======================================================================
 
 Senior Game Designer — Tripledot Studios, London
-September 2022 - February 2026
+Sept 2022 - Feb 2026
 ----------------------------------------------------------------------
-* Core Responsibilities: Owned the player experience and all gameplay 
-  content for Woodoku and Woodoku Blast, reporting directly to the CPO 
-  and Level Design Director. Created detailed design documents and 
-  wireframes, designed levels, and used data and experience to prioritise 
-  content and devise roadmaps.
-* Leadership & Mentorship: Led a 3-person level design team (Lead, Senior, 
-  Mid-level); successfully mentored one Junior to Mid-level to Senior, 
-  and another from Junior to Mid-level. Successfully completed an 
-  8-module corporate management development programme.
-* Team Collaboration: Directed the production of features and mechanics, 
-  working closely with Product, Analysts, Development, Art and QA to 
-  create the best possible features from pre-production to post-release. 
-  Contributed to creative brainstorming and provided advice on new game 
-  projects within the studio.
-* Data & Analytics: Utilised analysis skills and ran intensive experiments 
-  to deeply understand player behaviour, evaluating the impact of design 
-  iterations to guide feature improvements and future roadmaps.
-
-Woodoku — 150M+ Downloads
-* Owned all gameplay elements; designed systems, levels and features. 
-  Created a level extension that increased engagement by 20% and ARPDAU 
-  by 15%. Engineered new shape-generation algorithms that boosted retention 
-  by 5%, designed a custom level editor, and curated and optimised 152 
-  levels weekly for LiveOps.
-
-Woodoku Blast — 20M+ Downloads
-* Owned the design and production of all gameplay elements, systems and 
-  UX design, including haptics and audio. Created features that drove a 
-  10% increase in ARPDAU, and devised extensive A/B testing and 
-  data-driven level design iterations to deeply understand player 
-  behaviour and boost retention by 5%.
-
-Design Consultant, Composer — Meathook, Indie Game
-February 2025 - July 2026
-----------------------------------------------------------------------
-* Consulted on the game’s design, directly improving mechanics, user 
-  flows, level design and UI/UX design.
-* Co-wrote, produced, mixed and mastered the soundtrack for the indie 
-  title Meathook under the alias HYPNO.
+Design lead for Woodoku (150M+ downloads) and Woodoku Blast (20M+),
+owning the full player experience from core gameplay to live content,
+reporting directly to the CPO and Level Design Director.
+* Raised Woodoku engagement by 20% and ARPDAU by 15% by redesigning the
+  steep difficulty curve with a gentler ramp and small spikes, keeping
+  players challenged without frustrating them into churning.
+* Increased Woodoku Blast ARPDAU by over 10% by designing and producing
+  new features, mechanics and LiveOps events, while also raising D30
+  retention by 5% through A/B-tested level iterations.
+* Lifted Woodoku D30 retention by 5% by engineering new shape-generation
+  algorithms, while creating and optimising 152 levels a week for
+  LiveOps.
+* Cut level production time by 50% by designing a visual level editor to
+  replace hand-edited JSON files: a paintbrush-and-palette workflow with
+  instant in-editor playtesting, also improving quality and variety.
+* Owned design across gameplay, systems, UX, haptics and audio for
+  Woodoku and Woodoku Blast.
+* Directed production of all owned features from ideation to
+  post-release, with the final say on scope and direction, working
+  directly with Product, Engineering, Art and QA.
+* Co-owned the roadmap with the Product Manager, pitching new features
+  and plans to stakeholders.
+* Led a 3-person design team, mentoring two designers through promotions
+  (Junior → Senior, Junior → Mid), and completed an 8-module management
+  programme.
+* Organised and ran playtests and brainstorms, and consulted on new game
+  projects across the studio.
 
 Game Designer — Playtika, London
 June 2020 - June 2022
 ----------------------------------------------------------------------
-* Collaborated with the Product Lead as the sole game designer, providing 
-  the game design and player perspective to creative discussions for 
-  BRIX Blast Friends and BRIX Blast Rivals.
-* Designed and curated dozens of features, managing their development 
-  from the initial idea to final implementation by writing detailed 
-  specifications and overseeing the work of the developers and artists.
-* Solely responsible for level design for both titles, utilising data 
-  analysis to inform level design iterations that optimised and improved 
-  retention, engagement and monetisation.
+Sole Game Designer on BRIX Blast Friends and BRIX Blast Rivals,
+reporting directly to the Product Lead, owning all design and
+documentation and representing the player in product decisions.
+* Designed and curated dozens of features, managing their development
+  from the initial idea to final implementation by writing detailed
+  specs and directing the work of the developers and artists.
+* Solely responsible for level design on both titles, using player data
+  to iterate on levels and improve retention, engagement and
+  monetisation.
 
 QA Lead & Level Designer — Massive Monster, Southampton
-October 2015 - August 2016
+Oct 2015 - Aug 2016
 ----------------------------------------------------------------------
-* "Your dedication, attitude and all round personality have made you 
-  a joy to work with." – Jay Armstrong, Co-Founder
-* Designed and curated over 50% of the levels and designed various 
-  game objects and mechanics for The Adventure Pals, and contributed to 
-  the level design effort for Never Give Up.
-* Responsible for all QA and level curation for both titles, ensuring 
-  high level quality and reliable game stability.
+‘Your dedication, attitude and all round personality have made you a joy
+to work with.’ – Jay Armstrong, Co-Founder
+* Designed and curated over 50% of the levels and designed various
+  mechanics for The Adventure Pals, designed the hardest levels for
+  Never Give Up, and curated and edited a large set of external levels.
+* Responsible for all QA and level curation for both titles, ensuring
+  polished levels and game stability.
 
-QA Tester — Excalibur Publishing, Banbury
-October 2015 - August 2016
+QA Tester (Part-Time) — Excalibur Publishing, Banbury
+Oct 2015 - Aug 2016
 ----------------------------------------------------------------------
-* Responsible for QA of over 10 Steam titles, including Jalopy and 
-  Shoppe Keep; which required a strong grasp of gameplay mechanics to 
+* Responsible for QA of over 10 Steam titles, including Jalopy and
+  Shoppe Keep, which required a strong grasp of gameplay mechanics to
   effectively identify, analyse and document bugs.
 
 ======================================================================
-PERSONAL PROJECTS
+MUSIC
 ======================================================================
 
-Walder Games — Independent Game Developer
-February 2026 - Present
-----------------------------------------------------------------------
-* Designed, developed and released a mobile game called Penguin Slide 
-  in Unity for Android and Web. Programmed in Unity and created all 
-  art, music, SFX and levels, utilising Antigravity to accelerate 
-  development.
-
 HYPNO — Electronic Music Duo
-2020 - Present
+June 2020 - Present
 ----------------------------------------------------------------------
-* Co-wrote, produced and mixed 3 singles released across all major 
-  music platforms; created custom single artwork using Photoshop.
+* Co-wrote, produced and mixed 3 singles released across all major music
+  platforms and aired on BBC Introducing; created custom single artwork
+  using Photoshop.
 
 ======================================================================
 EDUCATION
 ======================================================================
 
-Bournemouth University
-BSc Games Programming (2:1) | September 2016 - June 2019
+Bournemouth University — BSc Games Programming (2:1)
+Sept 2016 - June 2019
 ----------------------------------------------------------------------
-* Completed a research dissertation involving a reaction-time-based 
-  mobile game in Unity (75%) and developed core skills through the 
-  following modules: Gameplay, Physics, UI, Core Loops and AI.
+* Completed a research dissertation involving a reaction-time-based
+  mobile game in Unity (75%) and developed core skills through modules
+  in Gameplay, Physics, UI, Core Loops and AI.
 
-Peter Symonds College
-Maths, Physics & Computing A-Levels | September 2013 - June 2015
+Peter Symonds College — Maths, Physics & Computing A-Levels
+Sept 2013 - June 2015
 
 ======================================================================
 SKILLS
 ======================================================================
-* Level Design, Gameplay Design, Systems Design, UI/UX, LiveOps, 
-  Balancing & Economy, Wireframing, QA Systems.
-* Unity, Photoshop, Looker, Figma, Miro, VSCode, Aseprite, Excel/Sheets, 
-  GitHub, JIRA, Confluence, Antigravity, Blender.
-* Experience with C#, C++ and SQL and highly knowledgeable in all 
-  core programming fundamentals.
+* Gameplay Design, Level Design, Systems Design, UI/UX, LiveOps,
+  Balancing & Economy, Wireframing, Tools, QA Systems.
+* Unity, Photoshop, Looker, Figma, Miro, VSCode, Aseprite, Excel/Sheets,
+  GitHub, JIRA, Confluence, Claude, Antigravity, Blender.
+* Experienced with C#, C++ and SQL and utilising AI tools to visualise
+  concepts, accelerate development and create rapid prototypes.
 
 ======================================================================
 INTERESTS
 ======================================================================
-* Travelling: Currently travelling around Southeast Asia since February 2026.
-* Music: Guitarist, self-taught music producer currently writing and 
-  producing 2 albums. Previously recorded with a Grammy-winning producer, 
-  aired by BBC Introducing and performed at a music festival.
-* Games: Constantly playing and staying up to date with the console, 
-  PC and mobile markets.
-* Hardware & Audio: Utilise self-taught electronics knowledge to modify 
+* Music: Guitarist, self-taught music producer currently writing and
+  producing 2 albums. Previously recorded with a Grammy-winning
+  producer, aired by BBC Introducing and performed at a music festival.
+* Travelling: Recently took an intentional career break to travel all
+  over Southeast Asia for 6 months.
+* Games: Constantly playing and staying up to date with the console, PC
+  and mobile markets.
+* Hardware & Audio: Utilise self-taught electronics knowledge to modify
   guitars and create guitar pedals.
-
-======================================================================
-FAVOURITE GAMES
-======================================================================
-Assassin’s Creed, Pokemon, Baldur’s Gate 3, Skyrim, CS:GO, Minecraft, 
-The Witcher 3, Halo, Stardew Valley, Zelda.
 ======================================================================
